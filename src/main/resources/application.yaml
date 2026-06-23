@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: api-product
+server:
+  port: 8080
+
